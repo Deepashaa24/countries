@@ -1,0 +1,118 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+    background: #f4f4f4;
+    color: rgb(7, 7, 6);
+      
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  h1, h2 {
+    margin: 0.5em 0;
+  }
+  
+  #search-input {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    margin: 20px auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+  }
+  
+  .filters {
+    margin: 20px 0;
+  }
+  
+  .filters button {
+    padding: 10px 15px;
+    margin: 0 10px;
+    font-size: 14px;
+    background: orange;
+    color: rgb(9, 9, 9);
+    border:0cqb;
+    border-radius: 5px;
+    cursor:auto;
+    transition: 0.3s;
+  }
+  
+  .filters button:hover {
+    background-color: darkorange;
+  }
+  
+  #countries-wrapper {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+                                                                                                                                                                                                                                                                                                                                                        
+  .country-card {                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+    background: rgb(254, 252, 252);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .country-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .country-flag {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+  }
+  
+  .country-name {
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 10px 0 5px;
+  }
+  
+  .country-info {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  #chart-wrapper {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+  
+  .bar {
+    display:table-header-group;
+    align-items: center;
+    margin: 8px 0;
+  }
+  
+  .bar-label {
+    width: 120px;
+    text-align: left;
+    margin-right: 10px;
+  }
+  
+  .bar-fill {
+    height: 25px;
+    background: orange;
+    transition: width 0.5s ease;
+    color: rgb(0, 0, 0);
+    padding-left: 500px;
+    display:flex;
+    align-items:normal;
+    border-radius: 5px;
+  }
+  
